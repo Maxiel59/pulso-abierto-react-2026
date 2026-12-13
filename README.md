@@ -45,7 +45,7 @@ Aplicación web construida con **React**, **TypeScript**, **Vite**, **React Rout
 
 ## Despliegue en Vercel
 
-* **URL pública de Vercel:** `[Completar con la URL desplegada en Vercel]`
+* **URL pública de Vercel:** `[https://pulso-abierto-react-2026-ce2m.vercel.app/]`
 * **Variables de entorno:** No se requieren variables de entorno obligatorias para consultar la API pública de CoinGecko (opcionalmente puede utilizarse `?demo=error` o `?demo=empty` en la URL para pruebas locales de estados).
 
 ## Mejora de mantenibilidad (Actividad 4)
@@ -59,5 +59,5 @@ Aplicación web construida con **React**, **TypeScript**, **Vite**, **React Rout
 * **Pruebas ejecutadas:** (`npm run test`).
 * **Build generado correctamente:** (`npm run build`).
 * **Preview comprobado:** (`npm run preview`).
-* **Despliegue realizado:** Pendiente de publicar en Vercel.
+* **Despliegue realizado:** publicado en Vercel.
 * **Fecha de verificación:** 2026-12-12
